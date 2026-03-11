@@ -1,0 +1,33 @@
+LTspice 24.1.4 for Windows
+Circuit: C:\Users\user\Desktop\Sisteme cu circuite integrate analogice\Proiect\MacucVlad\Etaj1\Etajul1.net
+Start Time: Wed Jan 21 20:48:49 2026
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 9.716 seconds.
+
+Files loaded:
+C:\Users\user\Desktop\Sisteme cu circuite integrate analogice\Proiect\MacucVlad\Etaj1\Etajul1.net
+C:\Users\user\AppData\Local\LTspice\lib\sub\OP482.lib
+
+Fourier components of V(vout)
+N-Period=1
+DC component:0.00141823
+
+Harmonic	Frequency	 Fourier 	Normalized	 Phase  	Normalized
+ Number 	  [Hz]   	Component	 Component	[degree]	Phase [deg]
+    1   	 1.000e+03	 1.764e+00	 1.000e+00	  -89.91°	    0.00°
+    2   	 2.000e+03	 5.397e-05	 3.059e-05	   90.42°	  180.33°
+    3   	 3.000e+03	 2.667e-04	 1.512e-04	 -109.62°	  -19.71°
+    4   	 4.000e+03	 6.531e-05	 3.702e-05	  144.49°	  234.39°
+    5   	 5.000e+03	 2.070e-04	 1.173e-04	 -136.31°	  -46.40°
+    6   	 6.000e+03	 7.730e-05	 4.382e-05	  123.29°	  213.20°
+    7   	 7.000e+03	 6.228e-04	 3.531e-04	  -75.11°	   14.80°
+    8   	 8.000e+03	 3.039e-04	 1.723e-04	  -75.38°	   14.52°
+    9   	 9.000e+03	 5.880e-04	 3.333e-04	   93.76°	  183.67°
+Partial Harmonic Distortion: 0.055344%
+Total Harmonic Distortion:   0.079036%
+
