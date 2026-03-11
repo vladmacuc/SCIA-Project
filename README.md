@@ -1,6 +1,6 @@
-# Proiect SCIA - Structuri și Circuite Integrate Analogice ⚡
+# Proiect SCIA - Sisteme cu Circuite Integrate Analogice ⚡
 
-Acest depozit conține documentația, schemele și simulările pentru un proiect realizat în cadrul disciplinei de Sisteme/Structuri cu Circuite Integrate Analogice (SCIA). Proiectul este structurat pe mai multe "etaje" funcționale, fiecare reprezentând o componentă specifică dintr-un lanț de procesare a semnalului.
+Acest depozit conține documentația, schemele și simulările pentru un proiect realizat în cadrul disciplinei de Sisteme cu Circuite Integrate Analogice (SCIA). Proiectul este structurat pe mai multe "etaje" funcționale, fiecare reprezentând o componentă specifică dintr-un lanț de procesare a semnalului.
 
 ## 📁 Structura Repository-ului
 
